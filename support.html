@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Technical Support - Camera Coach</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 40px 20px;
+            background-color: #fafafa;
+        }
+        
+        .container {
+            background: white;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 2px 20px rgba(0, 0, 0, 0.1);
+        }
+        
+        h1 {
+            color: #2c3e50;
+            font-size: 2.2em;
+            margin-bottom: 0.5em;
+            text-align: center;
+        }
+        
+        .app-name {
+            color: #d4af37;
+            font-weight: bold;
+        }
+        
+        h2 {
+            color: #34495e;
+            font-size: 1.4em;
+            margin-top: 2em;
+            margin-bottom: 1em;
+            border-bottom: 2px solid #ecf0f1;
+            padding-bottom: 0.5em;
+        }
+        
+        h3 {
+            color: #2980b9;
+            font-size: 1.2em;
+            margin-top: 1.5em;
+            margin-bottom: 0.8em;
+        }
+        
+        .requirements {
+            background-color: #e8f5e8;
+            border-left: 4px solid #27ae60;
+            padding: 15px;
+            margin: 20px 0;
+        }
+        
+        .troubleshooting-item {
+            background-color: #f8f9fa;
+            border: 1px solid #e9ecef;
+            border-radius: 8px;
+            padding: 20px;
+            margin: 15px 0;
+        }
+        
+        .problem {
+            color: #e74c3c;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+        
+        .solution {
+            color: #27ae60;
+        }
+        
+        .solution-steps {
+            margin: 10px 0;
+            padding-left: 0;
+        }
+        
+        .solution-steps li {
+            background: #fff;
+            margin: 8px 0;
+            padding: 8px 12px;
+            border-left: 3px solid #d4af37;
+            border-radius: 0 4px 4px 0;
+        }
+        
+        .contact-section {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 30px;
+            border-radius: 12px;
+            margin-top: 2em;
+            text-align: center;
+        }
+        
+        .contact-section h2 {
+            color: white;
+            border-bottom: 2px solid rgba(255,255,255,0.3);
+        }
+        
+        .contact-section a {
+            color: #fff;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        
+        .contact-section a:hover {
+            text-decoration: underline;
+        }
+        
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin: 20px 0;
+        }
+        
+        .feature-card {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 8px;
+            border: 1px solid #e9ecef;
+            text-align: center;
+        }
+        
+        .feature-icon {
+            font-size: 2em;
+            margin-bottom: 10px;
+            color: #d4af37;
+        }
+        
+        @media (max-width: 600px) {
+            .container {
+                padding: 20px;
+                margin: 10px;
+            }
+            
+            body {
+                padding: 0;
+            }
+            
+            .feature-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Technical Support</h1>
+        <p style="text-align: center; color: #7f8c8d; font-style: italic;">
+            Get help with <span class="app-name">Camera Coach</span> - Your AI Photography Assistant
+        </p>
+
+        <h2>System Requirements</h2>
+        <div class="requirements">
+            <ul>
+                <li><strong>iOS:</strong> iOS 15.0 or later</li>
+                <li><strong>Device:</strong> iPhone with camera capability</li>
+                <li><strong>Storage:</strong> At least 100MB free space</li>
+                <li><strong>Permissions:</strong> Camera access required for full functionality</li>
+            </ul>
+        </div>
+
+        <h2>Key Features Overview</h2>
+        <div class="feature-grid">
+            <div class="feature-card">
+                <div class="feature-icon">📸</div>
+                <h3>AI Composition Analysis</h3>
+                <p>Real-time analysis of your photos with intelligent composition suggestions</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">💡</div>
+                <h3>Smart Guidance</h3>
+                <p>Personalized photography tips based on your skill level and shooting context</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">⚙️</div>
+                <h3>Camera Optimization</h3>
+                <p>Automatic parameter optimization for different shooting modes and scenarios</p>
+            </div>
+        </div>
+
+        <h2>Common Issues & Solutions</h2>
+        
+        <div class="troubleshooting-item">
+            <div class="problem">🚨 Camera not working or black screen</div>
+            <div class="solution">
+                <strong>Solution:</strong>
+                <ol class="solution-steps">
+                    <li>Force close the app and reopen it</li>
+                    <li>Go to Settings > Privacy & Security > Camera and ensure Camera Coach has permission</li>
+                    <li>Restart your iPhone</li>
+                    <li>If issue persists, reinstall the app</li>
+                </ol>
+            </div>
+        </div>
+
+        <div class="troubleshooting-item">
+            <div class="problem">🚨 AI analysis not working</div>
+            <div class="solution">
+                <strong>Solution:</strong>
+                <ol class="solution-steps">
+                    <li>Ensure good lighting for optimal AI performance</li>
+                    <li>Check that Real-time Guidance is enabled in Settings</li>
+                    <li>Close other resource-intensive apps</li>
+                    <li>Restart the app if analysis seems stuck</li>
+                </ol>
+            </div>
+        </div>
+
+        <div class="troubleshooting-item">
+            <div class="problem">🚨 App crashing or freezing</div>
+            <div class="solution">
+                <strong>Solution:</strong>
+                <ol class="solution-steps">
+                    <li>Ensure you have enough storage space (at least 500MB free)</li>
+                    <li>Close other apps to free up memory</li>
+                    <li>Update to the latest iOS version</li>
+                    <li>Update Camera Coach to the latest version</li>
+                    <li>Restart your device</li>
+                </ol>
+            </div>
+        </div>
+
+        <div class="troubleshooting-item">
+            <div class="problem">🚨 Settings not saving</div>
+            <div class="solution">
+                <strong>Solution:</strong>
+                <ol class="solution-steps">
+                    <li>Make sure you tap "Done" after changing settings</li>
+                    <li>Restart the app to check if settings are preserved</li>
+                    <li>If problem persists, reset to default settings and reconfigure</li>
+                </ol>
+            </div>
+        </div>
+
+        <h2>Getting the Most Out of Camera Coach</h2>
+        
+        <h3>💡 Tips for Better Results</h3>
+        <ul>
+            <li><strong>Good Lighting:</strong> AI analysis works best in well-lit conditions</li>
+            <li><strong>Steady Hands:</strong> Hold your device steady for accurate composition analysis</li>
+            <li><strong>Experiment with Modes:</strong> Try different shooting modes (Portrait, Landscape, Night, etc.)</li>
+            <li><strong>Adjust Feedback Mode:</strong> Choose between Encouraging, Balanced, or Professional feedback</li>
+            <li><strong>Use Grid Lines:</strong> Enable composition grid for better framing</li>
+        </ul>
+
+        <h3>🎯 Shooting Mode Guide</h3>
+        <ul>
+            <li><strong>Portrait Mode:</strong> Best for people photography with background blur</li>
+            <li><strong>Landscape Mode:</strong> Optimized for wide scenic views and nature</li>
+            <li><strong>Macro Mode:</strong> Perfect for close-up detail photography</li>
+            <li><strong>Night Mode:</strong> Enhanced low-light performance</li>
+            <li><strong>Sports Mode:</strong> Fast-moving subjects and action shots</li>
+            <li><strong>Street Mode:</strong> Urban and documentary photography</li>
+        </ul>
+
+        <h2>Frequently Asked Questions</h2>
+        
+        <h3>Q: Does the app work offline?</h3>
+        <p>Yes! Camera Coach processes everything locally on your device and doesn't require an internet connection.</p>
+
+        <h3>Q: Does the app save or share my photos?</h3>
+        <p>No. Camera Coach analyzes photos in real-time but never saves or shares them. All processing is done locally on your device.</p>
+
+        <h3>Q: Can I use Camera Coach with third-party camera apps?</h3>
+        <p>Camera Coach is designed to work with its built-in camera interface for optimal AI integration.</p>
+
+        <h3>Q: Why does the app sometimes feel slow?</h3>
+        <p>AI processing requires computational power. Performance may vary on older devices or when running multiple apps simultaneously.</p>
+
+        <div class="contact-section">
+            <h2>Still Need Help?</h2>
+            <p>If you can't find a solution to your problem, we're here to help!</p>
+            
+            <p><strong>GitHub Issues:</strong><br>
+            <a href="https://github.com/jameschuai/cameracoach/issues" target="_blank">
+                Report bugs or request features on GitHub
+            </a></p>
+            
+            <p><strong>General Support:</strong><br>
+            Visit our <a href="https://github.com/jameschuai/cameracoach" target="_blank">GitHub repository</a> for documentation and community support</p>
+            
+            <p style="margin-top: 20px; font-size: 0.9em; opacity: 0.8;">
+                We typically respond to issues within 1-2 business days
+            </p>
+        </div>
+    </div>
+</body>
+</html>
